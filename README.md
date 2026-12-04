@@ -1,13 +1,13 @@
 ## Hi, I'm Michelle! 👋
 
-**Cloud Engineer | Azure · AWS · Terraform | Cloud Security & FinOps**
+**Security Analyst | Vulnerability Management & Cloud Security | AWS • Azure • Terraform • Python | CompTIA Security+ • CySA+ • AZ-104 (in progress)**
 
 I help businesses use the cloud safely without overspending. I build secure, repeatable infrastructure as code on AWS and Azure, automate security checks, and design cost guardrails that show where every cloud dollar goes. I'm looking for cloud engineering and cloud security roles.
 
 ### 🛡️ Certifications
 - CompTIA Security+
 - CompTIA CySA+
-- Microsoft Azure Administrator (AZ-104), exam in December 2026
+- Microsoft Azure Administrator (AZ-104), exam in progress
 
 ### ☁️ Featured Projects
 
@@ -55,7 +55,7 @@ Hands-on RHEL and Windows Server labs: users, groups and permissions, storage an
 - **Development:** JavaScript, React, HTML, CSS, Git
 
 ### 🌱 Currently Building & Learning
-- Preparing for the AZ-104 exam (December 2026)
+- Preparing for the AZ-104 exam (in progress)
 - Finishing Azure Cost Guardrails, then more Azure projects: automated backups, uptime monitoring, and serverless apps
 - Expanding my AWS project with CloudWatch security alerting and private-subnet networking
 
